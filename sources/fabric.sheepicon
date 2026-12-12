@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fabric",
+  "name": "Fabric",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "fabric",
+      "fabricmc"
+    ],
+    "loaders": [
+      "fabric"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><g transform=\"rotate(25 6 6)\"><path d=\"M2 1H10V3H2ZM2 9H10V11H2Z\"/><path d=\"M3 4H8L3 5.8ZM3 7 9 4.8V8H3Z\"/></g></svg>",
+  "light": {
+    "card": "#F7D7A5",
+    "ink": "#774214"
+  },
+  "dark": {
+    "card": "#76502F",
+    "ink": "#FFE4B9"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "quilt",
+  "name": "Quilt",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "quilt",
+      "quiltmc"
+    ],
+    "loaders": [
+      "quilt"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M1 1H5L1 5ZM7 1H11V5ZM11 7V11H7ZM1 7 5 11H1Z\" opacity=\".72\"/><path d=\"M6 1.6 10.4 6 6 10.4 1.6 6Z M6 4.5 4.5 6 6 7.5 7.5 6Z\" fill-rule=\"evenodd\"/></svg>",
+  "light": {
+    "card": "#FAC0D8",
+    "ink": "#8F1951"
+  },
+  "dark": {
+    "card": "#83305A",
+    "ink": "#FFDAEF"
+  }
+}

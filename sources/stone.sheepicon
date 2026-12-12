@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "stone",
+  "name": "Stone",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "stone",
+      "stone_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M.2 7 3 2 7.5 1 10 3.5 4 5.2 2.8 8.6Z\" opacity=\".7\"/><path d=\"M5 6 10.5 4.5 12 8 9 10.5 3.5 11Z\"/><path d=\"M0 8.2 2.65 10 2.4 11 1 10.5Z\" opacity=\".52\"/></svg>",
+  "light": {
+    "card": "#CBD4E2",
+    "ink": "#344259"
+  },
+  "dark": {
+    "card": "#404C60",
+    "ink": "#E5EDFF"
+  }
+}

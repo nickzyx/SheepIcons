@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "brick",
+  "name": "Brick",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "brick",
+      "brick_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M0 2H5.5V4H0ZM6.5 2H12V4H6.5ZM0 5H2V7H0ZM3 5H9V7H3ZM10 5H12V7H10ZM0 8H5.5V10H0ZM6.5 8H12V10H6.5Z\"/></svg>",
+  "light": {
+    "card": "#FCB9B7",
+    "ink": "#862024"
+  },
+  "dark": {
+    "card": "#872931",
+    "ink": "#FFE6E3"
+  }
+}

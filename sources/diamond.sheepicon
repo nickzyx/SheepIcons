@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "diamond",
+  "name": "Diamond",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "diamond",
+      "diamond_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M0 4 2.5 1H4L2.5 4ZM4 4 5.3 1H6.7L8 4ZM9.5 4 8 1H9.5L12 4ZM0 5H2.6L5 11ZM4 5H8L6 11.7ZM9.4 5H12L7 11Z\"/></svg>",
+  "light": {
+    "card": "#98E5F1",
+    "ink": "#005476"
+  },
+  "dark": {
+    "card": "#075679",
+    "ink": "#D1F9FF"
+  }
+}

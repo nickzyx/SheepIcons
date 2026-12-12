@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "gear",
+  "name": "Gear",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "gear",
+      "gear_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path fill-rule=\"evenodd\" d=\"M5 0H7L7.4 1.7 8.4 2.1 10 1.3 10.7 2 9.9 3.6 10.3 4.6 12 5V7L10.3 7.4 9.9 8.4 10.7 10 10 10.7 8.4 9.9 7.4 10.3 7 12H5L4.6 10.3 3.6 9.9 2 10.7 1.3 10 2.1 8.4 1.7 7.4 0 7V5L1.7 4.6 2.1 3.6 1.3 2 2 1.3 3.6 2.1 4.6 1.7ZM6 4a2 2 0 1 0 .01 0Z\"/></svg>",
+  "light": {
+    "card": "#C4CEDF",
+    "ink": "#2E3752"
+  },
+  "dark": {
+    "card": "#3C4961",
+    "ink": "#DFEBFF"
+  }
+}

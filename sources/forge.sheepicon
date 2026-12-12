@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "forge",
+  "name": "Forge",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "forge"
+    ],
+    "loaders": [
+      "forge"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M0 2H4V3H5V2H12V5H11Q9 5 9 7Q9 9 11 9V10.5H3V9Q5 9 5 7V6Q1.5 5.5 0 2Z\"/></svg>",
+  "light": {
+    "card": "#AACDF5",
+    "ink": "#173E77"
+  },
+  "dark": {
+    "card": "#2F4A79",
+    "ink": "#D7EAFF"
+  }
+}

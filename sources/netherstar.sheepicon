@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "netherstar",
+  "name": "Nether star",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "netherstar",
+      "netherstar_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M5 1Q5.7 6.1 10 7Q5.8 7.6 5 12Q4.4 7.6 0 7Q4.4 6 5 1ZM9.6 0Q10 2 12 2.4Q10 2.8 9.6 5Q9.2 2.8 7 2.4Q9.2 2 9.6 0Z\"/></svg>",
+  "light": {
+    "card": "#EFBDFE",
+    "ink": "#70188B"
+  },
+  "dark": {
+    "card": "#74378B",
+    "ink": "#FBDFFF"
+  }
+}

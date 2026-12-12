@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "gold",
+  "name": "Gold",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "gold",
+      "gold_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M4.5 1H7.5L8.7 5.3H3.3ZM1.5 6.5H4.5L5.7 10.8H.3ZM7.5 6.5H10.5L11.7 10.8H6.3Z\"/></svg>",
+  "light": {
+    "card": "#FFDF78",
+    "ink": "#774100"
+  },
+  "dark": {
+    "card": "#84570B",
+    "ink": "#FFF3B8"
+  }
+}

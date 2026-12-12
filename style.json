@@ -1,0 +1,8 @@
+{
+  "radius": 4.0,
+  "border": 0.7,
+  "gradient": 0.18,
+  "shadow": 0.25,
+  "highlight": 0.35,
+  "scale": 0.75
+}

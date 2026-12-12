@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chicken",
+  "name": "Chicken",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "chicken",
+      "chicken_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path fill-rule=\"evenodd\" d=\"M.5 11Q2 9 2 6.1Q2 3.6 4 3V1.5Q4 .2 5.1 .5L6 1.4Q7 .2 8 1L8 3Q10 4 10 6L12 7L9.5 8Q8 8.6 8.7 11ZM6.5 5V6.6H8V5Z\"/></svg>",
+  "light": {
+    "card": "#FFD2A0",
+    "ink": "#903809"
+  },
+  "dark": {
+    "card": "#9D4422",
+    "ink": "#FFE6B9"
+  }
+}

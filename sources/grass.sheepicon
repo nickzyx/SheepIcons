@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "grass",
+  "name": "Grass block",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "grass",
+      "grass_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path d=\"M.5 3 6 0 11.5 3 6 6Z\"/><path d=\"M.5 4.2 5.5 6.9V12L.5 9.3Z\" opacity=\".56\"/><path d=\"M6.5 6.9 11.5 4.2V9.3L6.5 12Z\" opacity=\".78\"/><path d=\"M.5 4.2 5.5 6.9V9L4 8.2V9.5L2.5 8.7V7L.5 6ZM6.5 6.9 11.5 4.2V6L10 6.8V8.3L8.5 9.1V7.6L6.5 8.7Z\"/></svg>",
+  "light": {
+    "card": "#BAE9A4",
+    "ink": "#205715"
+  },
+  "dark": {
+    "card": "#305E30",
+    "ink": "#DEFFD3"
+  }
+}

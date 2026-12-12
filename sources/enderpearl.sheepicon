@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "enderpearl",
+  "name": "Ender pearl",
+  "author": "SheepIcons contributors",
+  "license": "MIT",
+  "matches": {
+    "instanceIcons": [
+      "enderpearl",
+      "enderpearl_legacy"
+    ]
+  },
+  "glyph": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 12 12\"><path fill-rule=\"evenodd\" d=\"M6 .5a5.5 5.5 0 1 1-.01 0ZM2 6H3.6A2.4 2.4 0 0 1 6 3.6V2A4 4 0 0 0 2 6ZM7 8V9.6Q9.2 9 9.6 7H8Z\"/></svg>",
+  "light": {
+    "card": "#8FE3CE",
+    "ink": "#005448"
+  },
+  "dark": {
+    "card": "#125748",
+    "ink": "#C3FFEC"
+  }
+}
